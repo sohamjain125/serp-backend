@@ -14,7 +14,7 @@ app.add_middleware(
 )
 
 OPENSERP_BASE = "http://localhost:7000"
-LIMIT = 100
+LIMIT = 10
 
 _ENGINE_PATH = {"duckduckgo": "duck", "bing": "bing"}
 
